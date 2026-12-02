@@ -1,0 +1,14 @@
+name: EventSwiateczny2026
+version: 1.0.0
+main: pl.event2026.EventPlugin
+api-version: '1.21'
+description: Przedmioty z wydarzenia swiatecznego 2026
+commands:
+  event2026:
+    description: Przedmioty z wydarzenia swiatecznego 2026
+    aliases: [swieta2026, e2026]
+    usage: /event2026 <list|menu|give|giveall|reload>
+permissions:
+  event2026.admin:
+    description: Dostep do komendy /event2026
+    default: op

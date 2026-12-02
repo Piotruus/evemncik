@@ -1,0 +1,80 @@
+# Opis kazdego przedmiotu. Przed 'lore' plugin sam dodaje:
+#   » Jest to przedmiot z:
+#   » wydarzenia świątecznego (2026)
+# Kolory: &a &b &c &6 &e &f &7 &8 itd. Wlasciwosci specjalne sa w kodzie (po id).
+items:
+  mikolaj_sword:
+    material: NETHERITE_SWORD
+    model: "event2026:mikolaj_sword"
+    name: "&b&lMiecz Lodowego Mikołaja"
+    enchants:
+      sharpness: 7
+      sweeping_edge: 5
+      looting: 5
+      unbreaking: 10
+      mending: 1
+    lore:
+      - "&8» &7Po &auderzeniu &7gracza zamraża go"
+      - "&8» &7i nakłada &bSpowolnienie II &7na"
+      - "&8» &f4 sekundy&7. Zabity gracz upuszcza"
+      - "&8» &6prezent &7pełen łupów! Umiejętność"
+      - "&8» &7działa raz na &f15 sekund&7."
+
+  elf_bow:
+    material: BOW
+    model: "event2026:elf_bow"
+    name: "&a&lŁuk Elfa"
+    enchants:
+      power: 7
+      infinity: 1
+      punch: 2
+      unbreaking: 10
+    lore:
+      - "&8» &7Co &a5. strzała &7tego łuku jest"
+      - "&8» &7zaczarowana! Trafiony gracz zostaje"
+      - "&8» &eoznaczony &7na &f8 sekund&7, a Ty"
+      - "&8» &7dostajesz &bSzybkość II &7na &f5 sekund&7."
+      - "&8» &7Umiejętność działa raz na &f25 sekund&7."
+
+  santa_hat:
+    material: LEATHER_HELMET
+    model: "event2026:santa_hat"
+    name: "&c&lCzapka Mikołaja"
+    color: "#C41E1E"
+    enchants:
+      protection: 5
+      respiration: 3
+      aqua_affinity: 1
+      unbreaking: 10
+      mending: 1
+    attribute-slot: head
+    attributes:
+      armor: 3
+      armor_toughness: 3
+      max_health: 6
+    lore:
+      - "&8» &7Ta ciepła czapka daje Ci &c+3 serca"
+      - "&8» &7oraz &bodporność na zamrożenie&7."
+      - "&8» &7Jeśli ktoś Cię w niej zabije,"
+      - "&8» &7wypadnie z Ciebie &6prezent &7z łupami!"
+
+  chaos_snowball:
+    material: SNOWBALL
+    amount: 8
+    model: "event2026:chaos_snowball"
+    name: "&f&lŚnieżka Chaosu"
+    lore:
+      - "&8» &7Po trafieniu odrzuca gracza do tyłu,"
+      - "&8» &7oślepia go na &f2 sekundy &7i &bzamraża"
+      - "&8» &7go na &f3 sekundy&7. Przedmiot &ejednorazowy&7."
+
+  winter_totem:
+    material: AMETHYST_SHARD
+    model: "event2026:winter_totem"
+    name: "&d&lTotem Zimowej Mocy"
+    lore:
+      - "&8» &7Kliknij &aPPM&7, aby postawić pole"
+      - "&8» &7zimowej mocy o promieniu &f5 bloków&7."
+      - "&8» &7Ty dostajesz &cRegenerację II &7i &6Siłę I&7,"
+      - "&8» &7a wrogowie &bSpowolnienie II &7na &f10 sekund&7."
+      - "&8» &7Umiejętność działa raz na &f60 sekund&7."
